@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [4.7.0] - 2026-12-05
+
 ### Added
 
 - Add support for Stylelint 18.
@@ -188,7 +190,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 - Initial release.
 
-[Unreleased]: https://github.com/pascalduez/stylelint-config-css-modules/compare/4.6.0...HEAD
+[Unreleased]: https://github.com/pascalduez/stylelint-config-css-modules/compare/4.7.0...HEAD
+[4.7.0]: https://github.com/pascalduez/stylelint-config-css-modules/tags/4.7.0
 [4.6.0]: https://github.com/pascalduez/stylelint-config-css-modules/tags/4.6.0
 [4.5.1]: https://github.com/pascalduez/stylelint-config-css-modules/tags/4.5.1
 [4.5.0]: https://github.com/pascalduez/stylelint-config-css-modules/tags/4.5.0
