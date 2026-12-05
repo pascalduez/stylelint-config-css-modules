@@ -17,6 +17,9 @@
     "type": "git",
     "url": "git://github.com/pascalduez/stylelint-config-css-modules.git"
   },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
   "license": "Unlicense",
   "files": [
     "CHANGELOG.md",
