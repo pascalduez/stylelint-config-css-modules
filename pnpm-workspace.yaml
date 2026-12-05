@@ -3,6 +3,10 @@ registries:
     scopes: ['@']
     # supportsTimeField: true
 
+versioning:
+  changelog:
+    storage: repository
+
 # Explicitly allow or disallow packages install scripts.
 # Packages not listed in allowBuilds are disallowed by default and a warning is printed.
 # allowBuilds:

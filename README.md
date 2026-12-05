@@ -82,6 +82,41 @@ should necessarily have [stylelint-scss] installed.
 }
 ```
 
+## Developing
+
+This repository uses `pnpm`. Which means you must have `pnpm` on your path beforehand.  
+It will:
+
+- Handle the `pnpm` version used in this repository (and download it if needed).
+- Handle the `node` version used in this repository (and download it if needed).
+- Install dependencies.
+- Add changelog intents.
+- Release a new version.
+
+You can check that everything is in sync with `package.json` `devEngines` config
+by running:
+
+- `pnpm --version`
+- `pnpm exec node --version`
+
+### Testing
+
+```
+pnpm test
+```
+
+### Add a changelog intent
+
+```
+pnpm change
+```
+
+### Release a new version
+
+```
+pnpm version -r
+```
+
 ## Credits
 
 - [Pascal Duez](https://github.com/pascalduez)
