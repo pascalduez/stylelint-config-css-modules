@@ -16,5 +16,3 @@ trustPolicy: no-downgrade
 # Ignore the check for packages published more than 30 days ago.
 # Helpful for older versions of packages that lack a process for publishing with signatures or provenance.
 trustPolicyIgnoreAfter: 43200 # minutes (30 days)
-
-

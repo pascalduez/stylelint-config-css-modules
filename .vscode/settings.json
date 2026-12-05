@@ -14,7 +14,7 @@
     "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "[scss]": {
-    "editor.formatOnSave": false,
+    "editor.formatOnSave": true,
     "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "[json]": {
