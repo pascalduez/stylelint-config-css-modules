@@ -55,7 +55,6 @@
   },
   "devDependencies": {
     "oxfmt": "^0.81.0",
-    "postcss": "^8.5.34",
     "rollup": "^4.69.3",
     "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0",

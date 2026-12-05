@@ -191,9 +191,6 @@ importers:
       oxfmt:
         specifier: ^0.81.0
         version: 0.81.0
-      postcss:
-        specifier: ^8.5.34
-        version: 8.5.34
       rollup:
         specifier: ^4.69.3
         version: 4.69.3
